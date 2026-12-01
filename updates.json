@@ -4,7 +4,7 @@
     {
       "version": "1.2.0",
       "url": "https://github.com/Pylogmon/manggo-plugin-microsoft-tts/releases/download/v1.2.0/manggo-plugin-microsoft-tts.mplugin",
-      "sha256": "7b9daa53e6285297bfc358a8a3a3bb0faa3d557e55043cfba1d6124c7e5cbb2f",
+      "sha256": "f1b23d8dfdcb055fbf8a4dec44a10a725d585aae7d5fa267e5481d9b8fb9318f",
       "requires": {
         "minAppVersion": "1.3.10"
       }

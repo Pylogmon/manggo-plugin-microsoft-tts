@@ -3,7 +3,7 @@
   "id": "edge-read-aloud-tts",
   "name": "Microsoft TTS",
   "version": "1.1.0",
-  "description": "使用 Microsoft Edge「大声朗读」在线合成语音，无需 API Key。支持 Manggo 的 14 个语言选项，可选择发音人并调整语速、音调、音量和 MP3 音质。",
+  "description": "使用 Microsoft Edge「大声朗读」在线合成语音，无需 API Key。支持 77 个语言选项，可选择发音人并调整语速、音调、音量和 MP3 音质。",
   "author": "Pylogmon",
   "homepage": "https://github.com/Pylogmon/manggo-plugin-microsoft-tts",
   "updateUrl": "https://github.com/Pylogmon/manggo-plugin-microsoft-tts/releases/latest/download/updates.json",
@@ -27,20 +27,83 @@
       "entry": "tts",
       "language": {
         "auto": "auto",
-        "zh_CN": "zh-CN",
-        "zh_TW": "zh-TW",
-        "en_US": "en-US",
-        "ja_JP": "ja-JP",
-        "ko_KR": "ko-KR",
-        "de_DE": "de-DE",
-        "fr_FR": "fr-FR",
-        "es_ES": "es-ES",
-        "it_IT": "it-IT",
-        "pt_BR": "pt-BR",
-        "pt_PT": "pt-PT",
-        "ru_RU": "ru-RU",
-        "uk_UA": "uk-UA",
-        "vi_VN": "vi-VN"
+        "af-ZA": "af-ZA",
+        "am-ET": "am-ET",
+        "ar-Arab": "ar-SA",
+        "arz-EG": "ar-EG",
+        "az-AZ": "az-AZ",
+        "bg-BG": "bg-BG",
+        "bn-BD": "bn-BD",
+        "bs-BA": "bs-BA",
+        "ca-ES": "ca-ES",
+        "cs-CZ": "cs-CZ",
+        "cy-GB": "cy-GB",
+        "da-DK": "da-DK",
+        "de-DE": "de-DE",
+        "el-GR": "el-GR",
+        "en-US": "en-US",
+        "es-ES": "es-ES",
+        "et-EE": "et-EE",
+        "fa-IR": "fa-IR",
+        "fi-FI": "fi-FI",
+        "fr-FR": "fr-FR",
+        "ga-IE": "ga-IE",
+        "gl-ES": "gl-ES",
+        "gu-IN": "gu-IN",
+        "he-IL": "he-IL",
+        "hi-IN": "hi-IN",
+        "hr-HR": "hr-HR",
+        "hu-HU": "hu-HU",
+        "id-ID": "id-ID",
+        "is-IS": "is-IS",
+        "it-IT": "it-IT",
+        "ja-JP": "ja-JP",
+        "jv-ID": "jv-ID",
+        "ka-GE": "ka-GE",
+        "kk-KZ": "kk-KZ",
+        "km-KH": "km-KH",
+        "kn-IN": "kn-IN",
+        "ko-KR": "ko-KR",
+        "lo-LA": "lo-LA",
+        "lt-LT": "lt-LT",
+        "lv-LV": "lv-LV",
+        "mk-MK": "mk-MK",
+        "ml-IN": "ml-IN",
+        "mn-Cyrl": "mn-MN",
+        "mr-IN": "mr-IN",
+        "ms-MY": "ms-MY",
+        "mt-MT": "mt-MT",
+        "my-MM": "my-MM",
+        "nb-NO": "nb-NO",
+        "ne-NP": "ne-NP",
+        "nl-NL": "nl-NL",
+        "pl-PL": "pl-PL",
+        "ps-AF": "ps-AF",
+        "pt-BR": "pt-BR",
+        "pt-PT": "pt-PT",
+        "ro-RO": "ro-RO",
+        "ru-RU": "ru-RU",
+        "si-LK": "si-LK",
+        "sk-SK": "sk-SK",
+        "sl-SI": "sl-SI",
+        "so-SO": "so-SO",
+        "sq-AL": "sq-AL",
+        "sr-Cyrl": "sr-RS",
+        "su-ID": "su-ID",
+        "sv-SE": "sv-SE",
+        "sw-TZ": "sw-TZ",
+        "ta-IN": "ta-IN",
+        "te-IN": "te-IN",
+        "th-TH": "th-TH",
+        "tl-PH": "fil-PH",
+        "tr-TR": "tr-TR",
+        "uk-UA": "uk-UA",
+        "ur-PK": "ur-PK",
+        "uz-UZ": "uz-UZ",
+        "vi-VN": "vi-VN",
+        "yue-Hant": "zh-HK",
+        "zh-Hans": "zh-CN",
+        "zh-Hant": "zh-TW"
       },
       "config": [
         {
@@ -56,11 +119,11 @@
             },
             {
               "label": "简体中文",
-              "value": "zh-CN"
+              "value": "zh-Hans"
             },
             {
               "label": "繁体中文",
-              "value": "zh-TW"
+              "value": "zh-Hant"
             },
             {
               "label": "英语（美国）",
@@ -109,6 +172,258 @@
             {
               "label": "越南语",
               "value": "vi-VN"
+            },
+            {
+              "label": "南非荷兰语",
+              "value": "af-ZA"
+            },
+            {
+              "label": "阿姆哈拉语",
+              "value": "am-ET"
+            },
+            {
+              "label": "阿拉伯语",
+              "value": "ar-Arab"
+            },
+            {
+              "label": "埃及阿拉伯语",
+              "value": "arz-EG"
+            },
+            {
+              "label": "阿塞拜疆语",
+              "value": "az-AZ"
+            },
+            {
+              "label": "保加利亚语",
+              "value": "bg-BG"
+            },
+            {
+              "label": "孟加拉语",
+              "value": "bn-BD"
+            },
+            {
+              "label": "波斯尼亚语",
+              "value": "bs-BA"
+            },
+            {
+              "label": "加泰罗尼亚语",
+              "value": "ca-ES"
+            },
+            {
+              "label": "捷克语",
+              "value": "cs-CZ"
+            },
+            {
+              "label": "威尔士语",
+              "value": "cy-GB"
+            },
+            {
+              "label": "丹麦语",
+              "value": "da-DK"
+            },
+            {
+              "label": "希腊语",
+              "value": "el-GR"
+            },
+            {
+              "label": "爱沙尼亚语",
+              "value": "et-EE"
+            },
+            {
+              "label": "波斯语",
+              "value": "fa-IR"
+            },
+            {
+              "label": "芬兰语",
+              "value": "fi-FI"
+            },
+            {
+              "label": "爱尔兰语",
+              "value": "ga-IE"
+            },
+            {
+              "label": "加利西亚语",
+              "value": "gl-ES"
+            },
+            {
+              "label": "古吉拉特语",
+              "value": "gu-IN"
+            },
+            {
+              "label": "希伯来语",
+              "value": "he-IL"
+            },
+            {
+              "label": "印地语",
+              "value": "hi-IN"
+            },
+            {
+              "label": "克罗地亚语",
+              "value": "hr-HR"
+            },
+            {
+              "label": "匈牙利语",
+              "value": "hu-HU"
+            },
+            {
+              "label": "印度尼西亚语",
+              "value": "id-ID"
+            },
+            {
+              "label": "冰岛语",
+              "value": "is-IS"
+            },
+            {
+              "label": "爪哇语",
+              "value": "jv-ID"
+            },
+            {
+              "label": "格鲁吉亚语",
+              "value": "ka-GE"
+            },
+            {
+              "label": "哈萨克语",
+              "value": "kk-KZ"
+            },
+            {
+              "label": "高棉语",
+              "value": "km-KH"
+            },
+            {
+              "label": "卡纳达语",
+              "value": "kn-IN"
+            },
+            {
+              "label": "老挝语",
+              "value": "lo-LA"
+            },
+            {
+              "label": "立陶宛语",
+              "value": "lt-LT"
+            },
+            {
+              "label": "拉脱维亚语",
+              "value": "lv-LV"
+            },
+            {
+              "label": "马其顿语",
+              "value": "mk-MK"
+            },
+            {
+              "label": "马拉雅拉姆语",
+              "value": "ml-IN"
+            },
+            {
+              "label": "蒙古语",
+              "value": "mn-Cyrl"
+            },
+            {
+              "label": "马拉地语",
+              "value": "mr-IN"
+            },
+            {
+              "label": "马来语",
+              "value": "ms-MY"
+            },
+            {
+              "label": "马耳他语",
+              "value": "mt-MT"
+            },
+            {
+              "label": "缅甸语",
+              "value": "my-MM"
+            },
+            {
+              "label": "书面挪威语",
+              "value": "nb-NO"
+            },
+            {
+              "label": "尼泊尔语",
+              "value": "ne-NP"
+            },
+            {
+              "label": "荷兰语",
+              "value": "nl-NL"
+            },
+            {
+              "label": "波兰语",
+              "value": "pl-PL"
+            },
+            {
+              "label": "普什图语",
+              "value": "ps-AF"
+            },
+            {
+              "label": "罗马尼亚语",
+              "value": "ro-RO"
+            },
+            {
+              "label": "僧伽罗语",
+              "value": "si-LK"
+            },
+            {
+              "label": "斯洛伐克语",
+              "value": "sk-SK"
+            },
+            {
+              "label": "斯洛文尼亚语",
+              "value": "sl-SI"
+            },
+            {
+              "label": "索马里语",
+              "value": "so-SO"
+            },
+            {
+              "label": "阿尔巴尼亚语",
+              "value": "sq-AL"
+            },
+            {
+              "label": "塞尔维亚语",
+              "value": "sr-Cyrl"
+            },
+            {
+              "label": "巽他语",
+              "value": "su-ID"
+            },
+            {
+              "label": "瑞典语",
+              "value": "sv-SE"
+            },
+            {
+              "label": "斯瓦希里语",
+              "value": "sw-TZ"
+            },
+            {
+              "label": "泰米尔语",
+              "value": "ta-IN"
+            },
+            {
+              "label": "泰卢固语",
+              "value": "te-IN"
+            },
+            {
+              "label": "泰语",
+              "value": "th-TH"
+            },
+            {
+              "label": "菲律宾语",
+              "value": "tl-PH"
+            },
+            {
+              "label": "土耳其语",
+              "value": "tr-TR"
+            },
+            {
+              "label": "乌尔都语",
+              "value": "ur-PK"
+            },
+            {
+              "label": "乌兹别克语",
+              "value": "uz-UZ"
+            },
+            {
+              "label": "粤语",
+              "value": "yue-Hant"
             }
           ]
         },
@@ -573,6 +888,1022 @@
             {
               "label": "48 kHz / 192 kbps",
               "value": "audio-48khz-192kbitrate-mono-mp3"
+            }
+          ]
+        },
+        {
+          "key": "voiceAfZA",
+          "label": "南非荷兰语发音人",
+          "control": "select",
+          "default": "af-ZA-AdriNeural",
+          "options": [
+            {
+              "label": "Adri（女声）",
+              "value": "af-ZA-AdriNeural"
+            },
+            {
+              "label": "Willem（男声）",
+              "value": "af-ZA-WillemNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceAmET",
+          "label": "阿姆哈拉语发音人",
+          "control": "select",
+          "default": "am-ET-MekdesNeural",
+          "options": [
+            {
+              "label": "Mekdes（女声）",
+              "value": "am-ET-MekdesNeural"
+            },
+            {
+              "label": "Ameha（男声）",
+              "value": "am-ET-AmehaNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceArSA",
+          "label": "阿拉伯语发音人",
+          "control": "select",
+          "default": "ar-SA-ZariyahNeural",
+          "options": [
+            {
+              "label": "Zariyah（女声）",
+              "value": "ar-SA-ZariyahNeural"
+            },
+            {
+              "label": "Hamed（男声）",
+              "value": "ar-SA-HamedNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceArEG",
+          "label": "埃及阿拉伯语发音人",
+          "control": "select",
+          "default": "ar-EG-SalmaNeural",
+          "options": [
+            {
+              "label": "Salma（女声）",
+              "value": "ar-EG-SalmaNeural"
+            },
+            {
+              "label": "Shakir（男声）",
+              "value": "ar-EG-ShakirNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceAzAZ",
+          "label": "阿塞拜疆语发音人",
+          "control": "select",
+          "default": "az-AZ-BanuNeural",
+          "options": [
+            {
+              "label": "Banu（女声）",
+              "value": "az-AZ-BanuNeural"
+            },
+            {
+              "label": "Babek（男声）",
+              "value": "az-AZ-BabekNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceBgBG",
+          "label": "保加利亚语发音人",
+          "control": "select",
+          "default": "bg-BG-KalinaNeural",
+          "options": [
+            {
+              "label": "Kalina（女声）",
+              "value": "bg-BG-KalinaNeural"
+            },
+            {
+              "label": "Borislav（男声）",
+              "value": "bg-BG-BorislavNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceBnBD",
+          "label": "孟加拉语发音人",
+          "control": "select",
+          "default": "bn-BD-NabanitaNeural",
+          "options": [
+            {
+              "label": "Nabanita（女声）",
+              "value": "bn-BD-NabanitaNeural"
+            },
+            {
+              "label": "Pradeep（男声）",
+              "value": "bn-BD-PradeepNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceBsBA",
+          "label": "波斯尼亚语发音人",
+          "control": "select",
+          "default": "bs-BA-VesnaNeural",
+          "options": [
+            {
+              "label": "Vesna（女声）",
+              "value": "bs-BA-VesnaNeural"
+            },
+            {
+              "label": "Goran（男声）",
+              "value": "bs-BA-GoranNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceCaES",
+          "label": "加泰罗尼亚语发音人",
+          "control": "select",
+          "default": "ca-ES-JoanaNeural",
+          "options": [
+            {
+              "label": "Joana（女声）",
+              "value": "ca-ES-JoanaNeural"
+            },
+            {
+              "label": "Enric（男声）",
+              "value": "ca-ES-EnricNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceCsCZ",
+          "label": "捷克语发音人",
+          "control": "select",
+          "default": "cs-CZ-VlastaNeural",
+          "options": [
+            {
+              "label": "Vlasta（女声）",
+              "value": "cs-CZ-VlastaNeural"
+            },
+            {
+              "label": "Antonin（男声）",
+              "value": "cs-CZ-AntoninNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceCyGB",
+          "label": "威尔士语发音人",
+          "control": "select",
+          "default": "cy-GB-NiaNeural",
+          "options": [
+            {
+              "label": "Nia（女声）",
+              "value": "cy-GB-NiaNeural"
+            },
+            {
+              "label": "Aled（男声）",
+              "value": "cy-GB-AledNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceDaDK",
+          "label": "丹麦语发音人",
+          "control": "select",
+          "default": "da-DK-ChristelNeural",
+          "options": [
+            {
+              "label": "Christel（女声）",
+              "value": "da-DK-ChristelNeural"
+            },
+            {
+              "label": "Jeppe（男声）",
+              "value": "da-DK-JeppeNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceElGR",
+          "label": "希腊语发音人",
+          "control": "select",
+          "default": "el-GR-AthinaNeural",
+          "options": [
+            {
+              "label": "Athina（女声）",
+              "value": "el-GR-AthinaNeural"
+            },
+            {
+              "label": "Nestoras（男声）",
+              "value": "el-GR-NestorasNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceEtEE",
+          "label": "爱沙尼亚语发音人",
+          "control": "select",
+          "default": "et-EE-AnuNeural",
+          "options": [
+            {
+              "label": "Anu（女声）",
+              "value": "et-EE-AnuNeural"
+            },
+            {
+              "label": "Kert（男声）",
+              "value": "et-EE-KertNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceFaIR",
+          "label": "波斯语发音人",
+          "control": "select",
+          "default": "fa-IR-DilaraNeural",
+          "options": [
+            {
+              "label": "Dilara（女声）",
+              "value": "fa-IR-DilaraNeural"
+            },
+            {
+              "label": "Farid（男声）",
+              "value": "fa-IR-FaridNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceFiFI",
+          "label": "芬兰语发音人",
+          "control": "select",
+          "default": "fi-FI-NooraNeural",
+          "options": [
+            {
+              "label": "Noora（女声）",
+              "value": "fi-FI-NooraNeural"
+            },
+            {
+              "label": "Harri（男声）",
+              "value": "fi-FI-HarriNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceGaIE",
+          "label": "爱尔兰语发音人",
+          "control": "select",
+          "default": "ga-IE-OrlaNeural",
+          "options": [
+            {
+              "label": "Orla（女声）",
+              "value": "ga-IE-OrlaNeural"
+            },
+            {
+              "label": "Colm（男声）",
+              "value": "ga-IE-ColmNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceGlES",
+          "label": "加利西亚语发音人",
+          "control": "select",
+          "default": "gl-ES-SabelaNeural",
+          "options": [
+            {
+              "label": "Sabela（女声）",
+              "value": "gl-ES-SabelaNeural"
+            },
+            {
+              "label": "Roi（男声）",
+              "value": "gl-ES-RoiNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceGuIN",
+          "label": "古吉拉特语发音人",
+          "control": "select",
+          "default": "gu-IN-DhwaniNeural",
+          "options": [
+            {
+              "label": "Dhwani（女声）",
+              "value": "gu-IN-DhwaniNeural"
+            },
+            {
+              "label": "Niranjan（男声）",
+              "value": "gu-IN-NiranjanNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceHeIL",
+          "label": "希伯来语发音人",
+          "control": "select",
+          "default": "he-IL-HilaNeural",
+          "options": [
+            {
+              "label": "Hila（女声）",
+              "value": "he-IL-HilaNeural"
+            },
+            {
+              "label": "Avri（男声）",
+              "value": "he-IL-AvriNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceHiIN",
+          "label": "印地语发音人",
+          "control": "select",
+          "default": "hi-IN-SwaraNeural",
+          "options": [
+            {
+              "label": "Swara（女声）",
+              "value": "hi-IN-SwaraNeural"
+            },
+            {
+              "label": "Madhur（男声）",
+              "value": "hi-IN-MadhurNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceHrHR",
+          "label": "克罗地亚语发音人",
+          "control": "select",
+          "default": "hr-HR-GabrijelaNeural",
+          "options": [
+            {
+              "label": "Gabrijela（女声）",
+              "value": "hr-HR-GabrijelaNeural"
+            },
+            {
+              "label": "Srecko（男声）",
+              "value": "hr-HR-SreckoNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceHuHU",
+          "label": "匈牙利语发音人",
+          "control": "select",
+          "default": "hu-HU-NoemiNeural",
+          "options": [
+            {
+              "label": "Noemi（女声）",
+              "value": "hu-HU-NoemiNeural"
+            },
+            {
+              "label": "Tamas（男声）",
+              "value": "hu-HU-TamasNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceIdID",
+          "label": "印度尼西亚语发音人",
+          "control": "select",
+          "default": "id-ID-GadisNeural",
+          "options": [
+            {
+              "label": "Gadis（女声）",
+              "value": "id-ID-GadisNeural"
+            },
+            {
+              "label": "Ardi（男声）",
+              "value": "id-ID-ArdiNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceIsIS",
+          "label": "冰岛语发音人",
+          "control": "select",
+          "default": "is-IS-GudrunNeural",
+          "options": [
+            {
+              "label": "Gudrun（女声）",
+              "value": "is-IS-GudrunNeural"
+            },
+            {
+              "label": "Gunnar（男声）",
+              "value": "is-IS-GunnarNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceJvID",
+          "label": "爪哇语发音人",
+          "control": "select",
+          "default": "jv-ID-SitiNeural",
+          "options": [
+            {
+              "label": "Siti（女声）",
+              "value": "jv-ID-SitiNeural"
+            },
+            {
+              "label": "Dimas（男声）",
+              "value": "jv-ID-DimasNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceKaGE",
+          "label": "格鲁吉亚语发音人",
+          "control": "select",
+          "default": "ka-GE-EkaNeural",
+          "options": [
+            {
+              "label": "Eka（女声）",
+              "value": "ka-GE-EkaNeural"
+            },
+            {
+              "label": "Giorgi（男声）",
+              "value": "ka-GE-GiorgiNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceKkKZ",
+          "label": "哈萨克语发音人",
+          "control": "select",
+          "default": "kk-KZ-AigulNeural",
+          "options": [
+            {
+              "label": "Aigul（女声）",
+              "value": "kk-KZ-AigulNeural"
+            },
+            {
+              "label": "Daulet（男声）",
+              "value": "kk-KZ-DauletNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceKmKH",
+          "label": "高棉语发音人",
+          "control": "select",
+          "default": "km-KH-SreymomNeural",
+          "options": [
+            {
+              "label": "Sreymom（女声）",
+              "value": "km-KH-SreymomNeural"
+            },
+            {
+              "label": "Piseth（男声）",
+              "value": "km-KH-PisethNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceKnIN",
+          "label": "卡纳达语发音人",
+          "control": "select",
+          "default": "kn-IN-SapnaNeural",
+          "options": [
+            {
+              "label": "Sapna（女声）",
+              "value": "kn-IN-SapnaNeural"
+            },
+            {
+              "label": "Gagan（男声）",
+              "value": "kn-IN-GaganNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceLoLA",
+          "label": "老挝语发音人",
+          "control": "select",
+          "default": "lo-LA-KeomanyNeural",
+          "options": [
+            {
+              "label": "Keomany（女声）",
+              "value": "lo-LA-KeomanyNeural"
+            },
+            {
+              "label": "Chanthavong（男声）",
+              "value": "lo-LA-ChanthavongNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceLtLT",
+          "label": "立陶宛语发音人",
+          "control": "select",
+          "default": "lt-LT-OnaNeural",
+          "options": [
+            {
+              "label": "Ona（女声）",
+              "value": "lt-LT-OnaNeural"
+            },
+            {
+              "label": "Leonas（男声）",
+              "value": "lt-LT-LeonasNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceLvLV",
+          "label": "拉脱维亚语发音人",
+          "control": "select",
+          "default": "lv-LV-EveritaNeural",
+          "options": [
+            {
+              "label": "Everita（女声）",
+              "value": "lv-LV-EveritaNeural"
+            },
+            {
+              "label": "Nils（男声）",
+              "value": "lv-LV-NilsNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceMkMK",
+          "label": "马其顿语发音人",
+          "control": "select",
+          "default": "mk-MK-MarijaNeural",
+          "options": [
+            {
+              "label": "Marija（女声）",
+              "value": "mk-MK-MarijaNeural"
+            },
+            {
+              "label": "Aleksandar（男声）",
+              "value": "mk-MK-AleksandarNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceMlIN",
+          "label": "马拉雅拉姆语发音人",
+          "control": "select",
+          "default": "ml-IN-SobhanaNeural",
+          "options": [
+            {
+              "label": "Sobhana（女声）",
+              "value": "ml-IN-SobhanaNeural"
+            },
+            {
+              "label": "Midhun（男声）",
+              "value": "ml-IN-MidhunNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceMnMN",
+          "label": "蒙古语发音人",
+          "control": "select",
+          "default": "mn-MN-YesuiNeural",
+          "options": [
+            {
+              "label": "Yesui（女声）",
+              "value": "mn-MN-YesuiNeural"
+            },
+            {
+              "label": "Bataa（男声）",
+              "value": "mn-MN-BataaNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceMrIN",
+          "label": "马拉地语发音人",
+          "control": "select",
+          "default": "mr-IN-AarohiNeural",
+          "options": [
+            {
+              "label": "Aarohi（女声）",
+              "value": "mr-IN-AarohiNeural"
+            },
+            {
+              "label": "Manohar（男声）",
+              "value": "mr-IN-ManoharNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceMsMY",
+          "label": "马来语发音人",
+          "control": "select",
+          "default": "ms-MY-YasminNeural",
+          "options": [
+            {
+              "label": "Yasmin（女声）",
+              "value": "ms-MY-YasminNeural"
+            },
+            {
+              "label": "Osman（男声）",
+              "value": "ms-MY-OsmanNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceMtMT",
+          "label": "马耳他语发音人",
+          "control": "select",
+          "default": "mt-MT-GraceNeural",
+          "options": [
+            {
+              "label": "Grace（女声）",
+              "value": "mt-MT-GraceNeural"
+            },
+            {
+              "label": "Joseph（男声）",
+              "value": "mt-MT-JosephNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceMyMM",
+          "label": "缅甸语发音人",
+          "control": "select",
+          "default": "my-MM-NilarNeural",
+          "options": [
+            {
+              "label": "Nilar（女声）",
+              "value": "my-MM-NilarNeural"
+            },
+            {
+              "label": "Thiha（男声）",
+              "value": "my-MM-ThihaNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceNbNO",
+          "label": "书面挪威语发音人",
+          "control": "select",
+          "default": "nb-NO-PernilleNeural",
+          "options": [
+            {
+              "label": "Pernille（女声）",
+              "value": "nb-NO-PernilleNeural"
+            },
+            {
+              "label": "Finn（男声）",
+              "value": "nb-NO-FinnNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceNeNP",
+          "label": "尼泊尔语发音人",
+          "control": "select",
+          "default": "ne-NP-HemkalaNeural",
+          "options": [
+            {
+              "label": "Hemkala（女声）",
+              "value": "ne-NP-HemkalaNeural"
+            },
+            {
+              "label": "Sagar（男声）",
+              "value": "ne-NP-SagarNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceNlNL",
+          "label": "荷兰语发音人",
+          "control": "select",
+          "default": "nl-NL-ColetteNeural",
+          "options": [
+            {
+              "label": "Colette（女声）",
+              "value": "nl-NL-ColetteNeural"
+            },
+            {
+              "label": "Fenna（女声）",
+              "value": "nl-NL-FennaNeural"
+            },
+            {
+              "label": "Maarten（男声）",
+              "value": "nl-NL-MaartenNeural"
+            }
+          ]
+        },
+        {
+          "key": "voicePlPL",
+          "label": "波兰语发音人",
+          "control": "select",
+          "default": "pl-PL-ZofiaNeural",
+          "options": [
+            {
+              "label": "Zofia（女声）",
+              "value": "pl-PL-ZofiaNeural"
+            },
+            {
+              "label": "Marek（男声）",
+              "value": "pl-PL-MarekNeural"
+            }
+          ]
+        },
+        {
+          "key": "voicePsAF",
+          "label": "普什图语发音人",
+          "control": "select",
+          "default": "ps-AF-LatifaNeural",
+          "options": [
+            {
+              "label": "Latifa（女声）",
+              "value": "ps-AF-LatifaNeural"
+            },
+            {
+              "label": "GulNawaz（男声）",
+              "value": "ps-AF-GulNawazNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceRoRO",
+          "label": "罗马尼亚语发音人",
+          "control": "select",
+          "default": "ro-RO-AlinaNeural",
+          "options": [
+            {
+              "label": "Alina（女声）",
+              "value": "ro-RO-AlinaNeural"
+            },
+            {
+              "label": "Emil（男声）",
+              "value": "ro-RO-EmilNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceSiLK",
+          "label": "僧伽罗语发音人",
+          "control": "select",
+          "default": "si-LK-ThiliniNeural",
+          "options": [
+            {
+              "label": "Thilini（女声）",
+              "value": "si-LK-ThiliniNeural"
+            },
+            {
+              "label": "Sameera（男声）",
+              "value": "si-LK-SameeraNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceSkSK",
+          "label": "斯洛伐克语发音人",
+          "control": "select",
+          "default": "sk-SK-ViktoriaNeural",
+          "options": [
+            {
+              "label": "Viktoria（女声）",
+              "value": "sk-SK-ViktoriaNeural"
+            },
+            {
+              "label": "Lukas（男声）",
+              "value": "sk-SK-LukasNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceSlSI",
+          "label": "斯洛文尼亚语发音人",
+          "control": "select",
+          "default": "sl-SI-PetraNeural",
+          "options": [
+            {
+              "label": "Petra（女声）",
+              "value": "sl-SI-PetraNeural"
+            },
+            {
+              "label": "Rok（男声）",
+              "value": "sl-SI-RokNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceSoSO",
+          "label": "索马里语发音人",
+          "control": "select",
+          "default": "so-SO-UbaxNeural",
+          "options": [
+            {
+              "label": "Ubax（女声）",
+              "value": "so-SO-UbaxNeural"
+            },
+            {
+              "label": "Muuse（男声）",
+              "value": "so-SO-MuuseNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceSqAL",
+          "label": "阿尔巴尼亚语发音人",
+          "control": "select",
+          "default": "sq-AL-AnilaNeural",
+          "options": [
+            {
+              "label": "Anila（女声）",
+              "value": "sq-AL-AnilaNeural"
+            },
+            {
+              "label": "Ilir（男声）",
+              "value": "sq-AL-IlirNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceSrRS",
+          "label": "塞尔维亚语发音人",
+          "control": "select",
+          "default": "sr-RS-SophieNeural",
+          "options": [
+            {
+              "label": "Sophie（女声）",
+              "value": "sr-RS-SophieNeural"
+            },
+            {
+              "label": "Nicholas（男声）",
+              "value": "sr-RS-NicholasNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceSuID",
+          "label": "巽他语发音人",
+          "control": "select",
+          "default": "su-ID-TutiNeural",
+          "options": [
+            {
+              "label": "Tuti（女声）",
+              "value": "su-ID-TutiNeural"
+            },
+            {
+              "label": "Jajang（男声）",
+              "value": "su-ID-JajangNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceSvSE",
+          "label": "瑞典语发音人",
+          "control": "select",
+          "default": "sv-SE-SofieNeural",
+          "options": [
+            {
+              "label": "Sofie（女声）",
+              "value": "sv-SE-SofieNeural"
+            },
+            {
+              "label": "Mattias（男声）",
+              "value": "sv-SE-MattiasNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceSwTZ",
+          "label": "斯瓦希里语发音人",
+          "control": "select",
+          "default": "sw-TZ-RehemaNeural",
+          "options": [
+            {
+              "label": "Rehema（女声）",
+              "value": "sw-TZ-RehemaNeural"
+            },
+            {
+              "label": "Daudi（男声）",
+              "value": "sw-TZ-DaudiNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceTaIN",
+          "label": "泰米尔语发音人",
+          "control": "select",
+          "default": "ta-IN-PallaviNeural",
+          "options": [
+            {
+              "label": "Pallavi（女声）",
+              "value": "ta-IN-PallaviNeural"
+            },
+            {
+              "label": "Valluvar（男声）",
+              "value": "ta-IN-ValluvarNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceTeIN",
+          "label": "泰卢固语发音人",
+          "control": "select",
+          "default": "te-IN-ShrutiNeural",
+          "options": [
+            {
+              "label": "Shruti（女声）",
+              "value": "te-IN-ShrutiNeural"
+            },
+            {
+              "label": "Mohan（男声）",
+              "value": "te-IN-MohanNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceThTH",
+          "label": "泰语发音人",
+          "control": "select",
+          "default": "th-TH-PremwadeeNeural",
+          "options": [
+            {
+              "label": "Premwadee（女声）",
+              "value": "th-TH-PremwadeeNeural"
+            },
+            {
+              "label": "Niwat（男声）",
+              "value": "th-TH-NiwatNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceFilPH",
+          "label": "菲律宾语发音人",
+          "control": "select",
+          "default": "fil-PH-BlessicaNeural",
+          "options": [
+            {
+              "label": "Blessica（女声）",
+              "value": "fil-PH-BlessicaNeural"
+            },
+            {
+              "label": "Angelo（男声）",
+              "value": "fil-PH-AngeloNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceTrTR",
+          "label": "土耳其语发音人",
+          "control": "select",
+          "default": "tr-TR-EmelNeural",
+          "options": [
+            {
+              "label": "Emel（女声）",
+              "value": "tr-TR-EmelNeural"
+            },
+            {
+              "label": "Ahmet（男声）",
+              "value": "tr-TR-AhmetNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceUrPK",
+          "label": "乌尔都语发音人",
+          "control": "select",
+          "default": "ur-PK-UzmaNeural",
+          "options": [
+            {
+              "label": "Uzma（女声）",
+              "value": "ur-PK-UzmaNeural"
+            },
+            {
+              "label": "Asad（男声）",
+              "value": "ur-PK-AsadNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceUzUZ",
+          "label": "乌兹别克语发音人",
+          "control": "select",
+          "default": "uz-UZ-MadinaNeural",
+          "options": [
+            {
+              "label": "Madina（女声）",
+              "value": "uz-UZ-MadinaNeural"
+            },
+            {
+              "label": "Sardor（男声）",
+              "value": "uz-UZ-SardorNeural"
+            }
+          ]
+        },
+        {
+          "key": "voiceZhHK",
+          "label": "粤语发音人",
+          "control": "select",
+          "default": "zh-HK-HiuGaaiNeural",
+          "options": [
+            {
+              "label": "HiuGaai（女声）",
+              "value": "zh-HK-HiuGaaiNeural"
+            },
+            {
+              "label": "HiuMaan（女声）",
+              "value": "zh-HK-HiuMaanNeural"
+            },
+            {
+              "label": "WanLung（男声）",
+              "value": "zh-HK-WanLungNeural"
             }
           ]
         }
